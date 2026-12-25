@@ -1,0 +1,10 @@
+{
+  "platforms": [
+    "android"
+  ],
+  "android": {
+    "modules": [
+      "cn.leafpick.device.LeafDeviceModule"
+    ]
+  }
+}

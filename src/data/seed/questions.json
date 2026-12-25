@@ -1,0 +1,866 @@
+[
+  {
+    "type": "vocab",
+    "level": "A1",
+    "prompt": "apple",
+    "context": "She puts a red apple in her lunch bag.",
+    "options": ["香蕉", "橙子", "苹果", "葡萄"],
+    "answer": "C",
+    "explanation": "apple 是可数名词，意为“苹果”。"
+  },
+  {
+    "type": "vocab",
+    "level": "A1",
+    "prompt": "chair",
+    "context": "Please sit on this chair beside the window.",
+    "options": ["椅子", "桌子", "沙发", "书架"],
+    "answer": "A",
+    "explanation": "chair 意为“椅子”，通常指有靠背的坐具。"
+  },
+  {
+    "type": "vocab",
+    "level": "A1",
+    "prompt": "water",
+    "context": "Please drink some water after the game.",
+    "options": ["牛奶", "果汁", "茶", "水"],
+    "answer": "D",
+    "explanation": "water 作名词时意为“水”，是不可数名词。"
+  },
+  {
+    "type": "vocab",
+    "level": "A1",
+    "prompt": "open",
+    "context": "Can you open the window? It is warm in here.",
+    "options": ["关上", "打开", "修理", "移动"],
+    "answer": "B",
+    "explanation": "open 作动词时意为“打开”。"
+  },
+  {
+    "type": "vocab",
+    "level": "A1",
+    "prompt": "happy",
+    "context": "The children are happy to see the snow.",
+    "options": ["开心的", "疲倦的", "害怕的", "安静的"],
+    "answer": "A",
+    "explanation": "happy 意为“开心的、高兴的”。"
+  },
+  {
+    "type": "vocab",
+    "level": "A1",
+    "prompt": "teacher",
+    "context": "Our teacher reads a story to us every morning.",
+    "options": ["医生", "司机", "老师", "厨师"],
+    "answer": "C",
+    "explanation": "teacher 意为“老师”，由 teach 加 -er 构成。"
+  },
+  {
+    "type": "vocab",
+    "level": "A1",
+    "prompt": "listen",
+    "context": "Please listen to the birds in the garden.",
+    "options": ["看", "闻", "触摸", "听"],
+    "answer": "D",
+    "explanation": "listen 意为“听”，常与 to 连用。"
+  },
+  {
+    "type": "vocab",
+    "level": "A1",
+    "prompt": "green",
+    "context": "She is wearing a green jacket today.",
+    "options": ["绿色的", "红色的", "蓝色的", "黑色的"],
+    "answer": "A",
+    "explanation": "green 表示颜色“绿色的”。"
+  },
+  {
+    "type": "vocab",
+    "level": "A1",
+    "prompt": "run",
+    "context": "We run to the bus stop every morning.",
+    "options": ["走", "跑", "坐", "跳"],
+    "answer": "B",
+    "explanation": "run 意为“跑”，是不规则动词。"
+  },
+  {
+    "type": "vocab",
+    "level": "A1",
+    "prompt": "mother",
+    "context": "My mother makes soup on cold days.",
+    "options": ["爸爸", "奶奶", "妈妈", "阿姨"],
+    "answer": "C",
+    "explanation": "mother 意为“母亲、妈妈”。"
+  },
+  {
+    "type": "vocab",
+    "level": "A1",
+    "prompt": "rain",
+    "context": "The rain stopped before we left the house.",
+    "options": ["雨", "雪", "风", "云"],
+    "answer": "A",
+    "explanation": "rain 作名词时意为“雨”。"
+  },
+  {
+    "type": "vocab",
+    "level": "A1",
+    "prompt": "book",
+    "context": "She borrowed a book about animals from the library.",
+    "options": ["报纸", "杂志", "地图", "书"],
+    "answer": "D",
+    "explanation": "book 意为“书”，是可数名词。"
+  },
+  {
+    "type": "vocab",
+    "level": "A1",
+    "prompt": "sleep",
+    "context": "Babies need to sleep for many hours.",
+    "options": ["吃饭", "睡觉", "玩耍", "说话"],
+    "answer": "B",
+    "explanation": "sleep 意为“睡觉”，此处作动词。"
+  },
+  {
+    "type": "vocab",
+    "level": "A1",
+    "prompt": "small",
+    "context": "This bag is small, but it is very strong.",
+    "options": ["大的", "重的", "小的", "长的"],
+    "answer": "C",
+    "explanation": "small 意为“小的”，常用来描述尺寸。"
+  },
+  {
+    "type": "vocab",
+    "level": "A2",
+    "prompt": "borrow",
+    "context": "May I borrow your dictionary until tomorrow?",
+    "options": ["归还", "借来", "购买", "丢弃"],
+    "answer": "B",
+    "explanation": "borrow 意为“借来”，即把别人的东西借来使用。"
+  },
+  {
+    "type": "vocab",
+    "level": "A2",
+    "prompt": "arrive",
+    "context": "The train will arrive at the station at six.",
+    "options": ["出发", "经过", "等待", "到达"],
+    "answer": "D",
+    "explanation": "arrive 意为“到达”，常与 at 或 in 连用。"
+  },
+  {
+    "type": "vocab",
+    "level": "A2",
+    "prompt": "decide",
+    "context": "We must decide where to go for the holiday.",
+    "options": ["决定", "记住", "解释", "邀请"],
+    "answer": "A",
+    "explanation": "decide 意为“决定”，常接不定式或从句。"
+  },
+  {
+    "type": "vocab",
+    "level": "A2",
+    "prompt": "healthy",
+    "context": "A healthy breakfast gives you energy for the day.",
+    "options": ["昂贵的", "美味的", "健康的", "简单的"],
+    "answer": "C",
+    "explanation": "healthy 意为“健康的”，由 health 加 -y 构成。"
+  },
+  {
+    "type": "vocab",
+    "level": "A2",
+    "prompt": "invite",
+    "context": "I will invite my classmates to the party.",
+    "options": ["拜访", "邀请", "帮助", "等待"],
+    "answer": "B",
+    "explanation": "invite 意为“邀请”，常用 invite sb. to... 结构。"
+  },
+  {
+    "type": "vocab",
+    "level": "A2",
+    "prompt": "quiet",
+    "context": "The library is quiet in the afternoon.",
+    "options": ["拥挤的", "明亮的", "暖和的", "安静的"],
+    "answer": "D",
+    "explanation": "quiet 意为“安静的”，与 noisy 意思相反。"
+  },
+  {
+    "type": "vocab",
+    "level": "A2",
+    "prompt": "repair",
+    "context": "Someone will repair the broken bike this afternoon.",
+    "options": ["修理", "出售", "清洗", "借用"],
+    "answer": "A",
+    "explanation": "repair 意为“修理、修补”。"
+  },
+  {
+    "type": "vocab",
+    "level": "A2",
+    "prompt": "early",
+    "context": "She left home early to catch the first bus.",
+    "options": ["推迟", "匆忙", "提早", "缓慢"],
+    "answer": "C",
+    "explanation": "early 作副词时意为“早、提早”。"
+  },
+  {
+    "type": "vocab",
+    "level": "A2",
+    "prompt": "village",
+    "context": "A small river runs through the village.",
+    "options": ["城市", "村庄", "森林", "岛屿"],
+    "answer": "B",
+    "explanation": "village 意为“村庄”，通常比 town 小。"
+  },
+  {
+    "type": "vocab",
+    "level": "A2",
+    "prompt": "heavy",
+    "context": "This box is too heavy for me to lift.",
+    "options": ["轻的", "空的", "湿的", "重的"],
+    "answer": "D",
+    "explanation": "heavy 意为“重的”，与 light 意思相反。"
+  },
+  {
+    "type": "vocab",
+    "level": "A2",
+    "prompt": "choose",
+    "context": "You can choose one dessert after dinner.",
+    "options": ["烹饪", "分享", "选择", "带走"],
+    "answer": "C",
+    "explanation": "choose 意为“选择”，是不规则动词。"
+  },
+  {
+    "type": "vocab",
+    "level": "A2",
+    "prompt": "remember",
+    "context": "I still remember the name of my first teacher.",
+    "options": ["记得", "忘记", "拼写", "询问"],
+    "answer": "A",
+    "explanation": "remember 意为“记得”，与 forget 意思相反。"
+  },
+  {
+    "type": "vocab",
+    "level": "A2",
+    "prompt": "weather",
+    "context": "The weather is perfect for a walk today.",
+    "options": ["交通", "噪音", "风景", "天气"],
+    "answer": "D",
+    "explanation": "weather 意为“天气”，是不可数名词。"
+  },
+  {
+    "type": "vocab",
+    "level": "A2",
+    "prompt": "afraid",
+    "context": "My little cousin is afraid of large dogs.",
+    "options": ["友好的", "害怕的", "好奇的", "无聊的"],
+    "answer": "B",
+    "explanation": "afraid 是形容词，意为“害怕的”，常用 be afraid of。"
+  },
+  {
+    "type": "vocab",
+    "level": "B1",
+    "prompt": "achieve",
+    "context": "She worked hard to achieve her goal before the deadline.",
+    "options": ["实现", "放弃", "推迟", "怀疑"],
+    "answer": "A",
+    "explanation": "achieve 意为“实现、达到”，常与 goal 搭配。"
+  },
+  {
+    "type": "vocab",
+    "level": "B1",
+    "prompt": "avoid",
+    "context": "We took a side road to avoid the heavy traffic.",
+    "options": ["穿过", "制造", "避开", "观察"],
+    "answer": "C",
+    "explanation": "avoid 意为“避开、避免”，后接名词或动名词。"
+  },
+  {
+    "type": "vocab",
+    "level": "B1",
+    "prompt": "compare",
+    "context": "You should compare the two plans before deciding.",
+    "options": ["预测", "比较", "降低", "记录"],
+    "answer": "B",
+    "explanation": "compare 意为“比较”，常用 compare A with B。"
+  },
+  {
+    "type": "vocab",
+    "level": "B1",
+    "prompt": "encourage",
+    "context": "Teachers should encourage students to ask questions.",
+    "options": ["阻止", "批评", "命令", "鼓励"],
+    "answer": "D",
+    "explanation": "encourage 意为“鼓励”，常用 encourage sb. to do sth.。"
+  },
+  {
+    "type": "vocab",
+    "level": "B1",
+    "prompt": "increase",
+    "context": "The number of visitors will increase during the summer.",
+    "options": ["增加", "减少", "保持", "计算"],
+    "answer": "A",
+    "explanation": "increase 意为“增加”，可作动词或名词。"
+  },
+  {
+    "type": "vocab",
+    "level": "B1",
+    "prompt": "observe",
+    "context": "Visitors can observe the birds without disturbing them.",
+    "options": ["捕捉", "喂养", "观察", "收集"],
+    "answer": "C",
+    "explanation": "observe 意为“观察、注意到”。"
+  },
+  {
+    "type": "vocab",
+    "level": "B1",
+    "prompt": "prevent",
+    "context": "Regular exercise can help prevent some health problems.",
+    "options": ["治疗", "预防", "发现", "忍受"],
+    "answer": "B",
+    "explanation": "prevent 意为“预防、阻止”，常用 prevent... from...。"
+  },
+  {
+    "type": "vocab",
+    "level": "B1",
+    "prompt": "reduce",
+    "context": "We need to reduce the amount of plastic we use.",
+    "options": ["增加", "称量", "浪费", "减少"],
+    "answer": "D",
+    "explanation": "reduce 意为“减少、降低”。"
+  },
+  {
+    "type": "vocab",
+    "level": "B1",
+    "prompt": "reliable",
+    "context": "This website offers reliable information about local trains.",
+    "options": ["可靠的", "复杂的", "昂贵的", "过时的"],
+    "answer": "A",
+    "explanation": "reliable 意为“可靠的”，由 rely 加 -able 构成。"
+  },
+  {
+    "type": "vocab",
+    "level": "B1",
+    "prompt": "complex",
+    "context": "The instructions are too complex for a beginner.",
+    "options": ["简短的", "复杂的", "准确的", "安全的"],
+    "answer": "B",
+    "explanation": "complex 意为“复杂的”，与 simple 意思相反。"
+  },
+  {
+    "type": "vocab",
+    "level": "B1",
+    "prompt": "opportunity",
+    "context": "The course gives you an opportunity to practise speaking.",
+    "options": ["规则", "方法", "结果", "机会"],
+    "answer": "D",
+    "explanation": "opportunity 意为“机会”，是可数名词。"
+  },
+  {
+    "type": "vocab",
+    "level": "B1",
+    "prompt": "curious",
+    "context": "The child was curious about how the machine worked.",
+    "options": ["担心的", "耐心的", "好奇的", "骄傲的"],
+    "answer": "C",
+    "explanation": "curious 意为“好奇的”，常用 be curious about。"
+  },
+  {
+    "type": "vocab",
+    "level": "B2",
+    "prompt": "ambiguous",
+    "context": "The final sentence of the contract is deliberately ambiguous.",
+    "options": ["详细明确的", "模棱两可的", "具有法律效力的", "无关紧要的"],
+    "answer": "B",
+    "explanation": "ambiguous 意为“模棱两可的”，指意思不明确。"
+  },
+  {
+    "type": "vocab",
+    "level": "B2",
+    "prompt": "conserve",
+    "context": "The new rules aim to conserve water during the dry season.",
+    "options": ["净化", "运输", "检测", "节约"],
+    "answer": "D",
+    "explanation": "conserve 意为“节约、保护”，强调避免浪费。"
+  },
+  {
+    "type": "vocab",
+    "level": "B2",
+    "prompt": "deteriorate",
+    "context": "Without regular repairs, the old bridge will deteriorate quickly.",
+    "options": ["恶化", "扩建", "迁移", "加固"],
+    "answer": "A",
+    "explanation": "deteriorate 意为“恶化、变坏”，常指状况下降。"
+  },
+  {
+    "type": "vocab",
+    "level": "B2",
+    "prompt": "reluctant",
+    "context": "She was reluctant to accept the offer at first.",
+    "options": ["急切的", "有资格的", "不情愿的", "感激的"],
+    "answer": "C",
+    "explanation": "reluctant 意为“不情愿的”，常用 be reluctant to do。"
+  },
+  {
+    "type": "vocab",
+    "level": "C1",
+    "prompt": "meticulous",
+    "context": "The editor is meticulous about checking every detail.",
+    "options": ["众所周知的", "犹豫不决的", "宽宏大量的", "一丝不苟的"],
+    "answer": "D",
+    "explanation": "meticulous 意为“一丝不苟的”，强调对细节非常仔细。"
+  },
+  {
+    "type": "vocab",
+    "level": "C1",
+    "prompt": "ubiquitous",
+    "context": "Smartphones have become ubiquitous in daily life.",
+    "options": ["无处不在的", "迅速过时的", "高度复杂的", "十分昂贵的"],
+    "answer": "A",
+    "explanation": "ubiquitous 意为“无处不在的”，形容某物十分普遍。"
+  },
+  {
+    "type": "vocab",
+    "level": "C1",
+    "prompt": "alleviate",
+    "context": "The medicine can alleviate the pain for several hours.",
+    "options": ["引发", "忽视", "缓解", "测量"],
+    "answer": "C",
+    "explanation": "alleviate 意为“缓解、减轻”，常与 pain 等词搭配。"
+  },
+  {
+    "type": "vocab",
+    "level": "C1",
+    "prompt": "plausible",
+    "context": "Her explanation sounded plausible, but the facts did not support it.",
+    "options": ["完全虚假的", "似乎合理的", "过于冗长的", "非常熟悉的"],
+    "answer": "B",
+    "explanation": "plausible 意为“似乎合理的”，但未必真实。"
+  },
+  {
+    "type": "sentence",
+    "level": "A1",
+    "prompt": "My classmate walks to school with her friends every morning.",
+    "context": null,
+    "options": ["我的同学每天早上开车送朋友们去学校。", "我的同学每天下午和朋友们一起步行回家。", "我的同学每天早上和朋友们一起步行上学。", "我的同学每天早上独自一人步行去学校。"],
+    "answer": "C",
+    "explanation": "walk to school 表示“步行上学”，every morning 表示“每天早上”。"
+  },
+  {
+    "type": "sentence",
+    "level": "A1",
+    "prompt": "There are two oranges and a banana on the kitchen table.",
+    "context": null,
+    "options": ["厨房的桌子上有两根香蕉和一个橘子。", "厨房的桌子上有一个橘子和三个香蕉。", "厨房的桌子上有两个橘子和一个香蕉。", "客厅的桌子上有两个橘子和一个香蕉。"],
+    "answer": "C",
+    "explanation": "there are 表示“有”，数量要与后面的物品对应。"
+  },
+  {
+    "type": "sentence",
+    "level": "A1",
+    "prompt": "I usually get up at seven and have breakfast at seven thirty.",
+    "context": null,
+    "options": ["我通常七点起床，七点半吃早饭。", "我通常七点吃早饭，七点半起床。", "我通常六点起床，七点吃早饭。", "我通常七点起床，八点吃早饭。"],
+    "answer": "A",
+    "explanation": "get up 是“起床”，have breakfast 是“吃早饭”。"
+  },
+  {
+    "type": "sentence",
+    "level": "A1",
+    "prompt": "The blue coat is cheaper than the black one in the shop.",
+    "context": null,
+    "options": ["商店里那件黑色外套比蓝色的便宜。", "商店里那件蓝色外套和黑色的一样贵。", "商店里那件蓝色外套比黑色的便宜。", "商店里那件蓝色外套比黑色的贵。"],
+    "answer": "C",
+    "explanation": "cheaper than 表示“比……更便宜”。"
+  },
+  {
+    "type": "sentence",
+    "level": "A1",
+    "prompt": "My neighbour is cooking dinner in the kitchen right now.",
+    "context": null,
+    "options": ["我邻居现在正在客厅做晚饭。", "我邻居现在正在厨房做晚饭。", "我邻居现在正在厨房做午饭。", "我邻居刚刚在厨房做完了晚饭。"],
+    "answer": "B",
+    "explanation": "is cooking 是现在进行时，表示“正在做饭”。"
+  },
+  {
+    "type": "sentence",
+    "level": "A1",
+    "prompt": "We don't have any milk, so I will buy some this afternoon.",
+    "context": null,
+    "options": ["家里还有一些牛奶，所以今天下午不用买了。", "家里没有面包了，所以今天下午我会去买一些。", "家里没有牛奶了，所以今天上午我会去买一些。", "家里没有牛奶了，所以今天下午我会去买一些。"],
+    "answer": "D",
+    "explanation": "so 表示结果，some 指前文提到的牛奶。"
+  },
+  {
+    "type": "sentence",
+    "level": "A1",
+    "prompt": "The children are playing football in the park after school.",
+    "context": null,
+    "options": ["放学后孩子们正在公园里踢足球。", "放学后孩子们正在公园里打篮球。", "放学后孩子们正在学校操场上踢足球。", "午饭后孩子们正在公园里踢足球。"],
+    "answer": "A",
+    "explanation": "after school 是“放学后”，现在进行时表示动作正在发生。"
+  },
+  {
+    "type": "sentence",
+    "level": "A1",
+    "prompt": "She has a little dog and two white cats at home.",
+    "context": null,
+    "options": ["她家里有两只小狗和一只白猫。", "她家里有一只小狗和两只黑猫。", "她家里有一只小狗和两只白猫。", "她家里有一只小猫和两只白狗。"],
+    "answer": "C",
+    "explanation": "has 表示“有”，注意数量与颜色的对应。"
+  },
+  {
+    "type": "sentence",
+    "level": "A1",
+    "prompt": "The train to the city leaves at nine in the morning.",
+    "context": null,
+    "options": ["去城里的火车晚上九点到达。", "去海边的火车早上九点出发。", "去城里的公共汽车早上九点出发。", "去城里的火车早上九点出发。"],
+    "answer": "D",
+    "explanation": "leave 在这里表示交通工具“出发、离开”。"
+  },
+  {
+    "type": "sentence",
+    "level": "A1",
+    "prompt": "My father washes the family car every weekend.",
+    "context": null,
+    "options": ["我爸爸每个工作日洗家里的车。", "我爸爸每个周末洗家里的车。", "我妈妈每个周末洗家里的车。", "我爸爸每个周末洗家里的自行车。"],
+    "answer": "B",
+    "explanation": "every weekend 是“每个周末”，wash 是“洗”。"
+  },
+  {
+    "type": "sentence",
+    "level": "A1",
+    "prompt": "It is very cold outside, so please wear your warm hat.",
+    "context": null,
+    "options": ["外面很冷，所以请戴上你的保暖帽。", "外面很热，所以请戴上你的保暖帽。", "外面很冷，所以请脱下你的保暖帽。", "外面很冷，所以请把你的保暖帽收起来。"],
+    "answer": "A",
+    "explanation": "so 表示结果，wear 在这里是“戴着”。"
+  },
+  {
+    "type": "sentence",
+    "level": "A1",
+    "prompt": "The library is open from eight to six on weekdays.",
+    "context": null,
+    "options": ["工作日图书馆从六点开放到八点。", "周末图书馆从八点开放到六点。", "工作日图书馆从八点开放到六点。", "工作日图书馆从九点开放到六点。"],
+    "answer": "C",
+    "explanation": "be open from... to... 表示“从……开放到……”。"
+  },
+  {
+    "type": "sentence",
+    "level": "A1",
+    "prompt": "My friends and I often play games in the garden on sunny days.",
+    "context": null,
+    "options": ["天气晴朗的时候，我和朋友们经常在花园里做作业。", "天气晴朗的时候，我和朋友们经常在花园里玩游戏。", "下雨的时候，我和朋友们经常在花园里玩游戏。", "天气晴朗的时候，我和家人们经常在花园里玩游戏。"],
+    "answer": "B",
+    "explanation": "on sunny days 表示“在晴朗的日子里”，often 是“经常”。"
+  },
+  {
+    "type": "sentence",
+    "level": "A1",
+    "prompt": "There is a bus stop in front of the old hospital.",
+    "context": null,
+    "options": ["老医院后面有一个公共汽车站。", "老医院前面有一个火车站。", "老医院前面有一个公共汽车站。", "小商店前面有一个公共汽车站。"],
+    "answer": "C",
+    "explanation": "in front of 表示“在……前面”，there is 表示“有”。"
+  },
+  {
+    "type": "sentence",
+    "level": "A2",
+    "prompt": "Last weekend we visited a small museum and learned about old trains.",
+    "context": null,
+    "options": ["上周末我们参观了一个小博物馆，了解了老式飞机。", "上周末我们参观了一个小博物馆，了解了老式火车。", "下周末我们打算参观一个小博物馆，了解老式火车。", "上周末我们参观了一个大博物馆，了解了老式火车。"],
+    "answer": "B",
+    "explanation": "last weekend 表示过去，visited 和 learned 都是过去式。"
+  },
+  {
+    "type": "sentence",
+    "level": "A2",
+    "prompt": "If it snows tomorrow, we will stay at home and watch a film.",
+    "context": null,
+    "options": ["如果明天天气晴朗，我们就待在家里看电影。", "如果明天天气晴朗，我们就去电影院看电影。", "如果明天下雪，我们就去电影院看电影。", "如果明天下雪，我们就待在家里看电影。"],
+    "answer": "D",
+    "explanation": "if 引导条件句，主句用 will 表示将来的结果。"
+  },
+  {
+    "type": "sentence",
+    "level": "A2",
+    "prompt": "My sister has studied music for three years, and she enjoys it.",
+    "context": null,
+    "options": ["我姐姐学音乐已经三年了，而且她很喜欢音乐。", "我姐姐学音乐已经五年了，而且她很喜欢音乐。", "我姐姐学音乐已经三年了，但是她觉得音乐很难。", "我姐姐教音乐已经三年了，而且她很享受这个工作。"],
+    "answer": "A",
+    "explanation": "have studied ... for three years 表示动作已持续三年。"
+  },
+  {
+    "type": "sentence",
+    "level": "A2",
+    "prompt": "You should take an umbrella because the weather may change later.",
+    "context": null,
+    "options": ["你不必带伞，因为天气晚些时候可能会变。", "你应该带把伞，因为晚些时候一定会下雨。", "你应该带把伞，因为天气晚些时候可能会变。", "你应该带件外套，因为天气晚些时候可能会变。"],
+    "answer": "C",
+    "explanation": "should 表示建议，may 表示“可能”。"
+  },
+  {
+    "type": "sentence",
+    "level": "A2",
+    "prompt": "The little boy was so tired that he fell asleep on the bus.",
+    "context": null,
+    "options": ["那个小男孩太兴奋了，以至于在公共汽车上睡着了。", "那个小男孩太累了，以至于在公共汽车上睡着了。", "那个小男孩太累了，所以没有赶上公共汽车。", "那个小男孩太累了，以至于在公共汽车上哭了起来。"],
+    "answer": "B",
+    "explanation": "so... that... 表示“如此……以至于……”，fall asleep 是“睡着”。"
+  },
+  {
+    "type": "sentence",
+    "level": "A2",
+    "prompt": "Could you tell me how to get to the nearest bank?",
+    "context": null,
+    "options": ["你能告诉我最近的银行几点关门吗？", "你能告诉我去最近的邮局怎么走吗？", "你能告诉我谁在最近的银行工作吗？", "你能告诉我怎么去最近的银行吗？"],
+    "answer": "D",
+    "explanation": "Could you tell me how to get to...? 是礼貌问路句型。"
+  },
+  {
+    "type": "sentence",
+    "level": "A2",
+    "prompt": "We had to walk home because we missed the last bus.",
+    "context": null,
+    "options": ["因为错过了末班公共汽车，我们不得不步行回家。", "因为错过了末班火车，我们不得不步行回家。", "因为赶上了末班公共汽车，我们不得不步行回家。", "因为错过了末班公共汽车，我们决定打车回家。"],
+    "answer": "A",
+    "explanation": "had to 是 have to 的过去式，表示“不得不”。"
+  },
+  {
+    "type": "sentence",
+    "level": "A2",
+    "prompt": "This restaurant is more popular than the one across the street.",
+    "context": null,
+    "options": ["这家餐馆比街对面那家更便宜。", "这家餐馆没有街对面那家受欢迎。", "这家餐馆比街对面那家更受欢迎。", "街对面那家餐馆比这家更受欢迎。"],
+    "answer": "C",
+    "explanation": "more popular than 表示“比……更受欢迎”。"
+  },
+  {
+    "type": "sentence",
+    "level": "A2",
+    "prompt": "I have never seen such a beautiful garden before.",
+    "context": null,
+    "options": ["我以前从未见过这么漂亮的花园。", "我以前经常见到这么漂亮的花园。", "我以前从未见过这么安静的花园。", "我可能再也见不到这么漂亮的花园了。"],
+    "answer": "A",
+    "explanation": "never ... before 表示“以前从未……”，强调经历。"
+  },
+  {
+    "type": "sentence",
+    "level": "A2",
+    "prompt": "She is going to visit her grandparents during the summer holiday.",
+    "context": null,
+    "options": ["她打算在寒假期间去看望她的祖父母。", "她打算在暑假期间去看望她的祖父母。", "她打算在暑假期间和祖父母一起去旅行。", "她已经取消了暑假去看望祖父母的计划。"],
+    "answer": "B",
+    "explanation": "be going to 表示计划，during 表示“在……期间”。"
+  },
+  {
+    "type": "sentence",
+    "level": "A2",
+    "prompt": "The film started at seven, but we arrived twenty minutes late.",
+    "context": null,
+    "options": ["电影七点开始，但我们迟到了二十分钟。", "电影七点开始，但我们提前了二十分钟。", "电影七点半开始，而我们也迟到了二十分钟。", "电影七点结束，但我们迟到了二十分钟。"],
+    "answer": "A",
+    "explanation": "start at 表示“在……开始”，late 表示“迟到”。"
+  },
+  {
+    "type": "sentence",
+    "level": "A2",
+    "prompt": "You can borrow these books, but you must return them next Monday.",
+    "context": null,
+    "options": ["你可以借这些书，但必须在下周五归还。", "你可以借这些书，但不必在下周一归还。", "你可以借这些书，但必须在下周一归还。", "你不能借这些书，但必须在下周一归还。"],
+    "answer": "C",
+    "explanation": "can 表示允许，must 表示必须，return 在这里是“归还”。"
+  },
+  {
+    "type": "sentence",
+    "level": "A2",
+    "prompt": "The supermarket is between the post office and the bank.",
+    "context": null,
+    "options": ["超市在医院和银行之间。", "超市在邮局和银行之间。", "邮局在超市和银行之间。", "超市在邮局和银行对面。"],
+    "answer": "B",
+    "explanation": "between... and... 表示“在……和……之间”。"
+  },
+  {
+    "type": "sentence",
+    "level": "A2",
+    "prompt": "I forgot my phone at home, so I could not call my friend.",
+    "context": null,
+    "options": ["我把手机忘在家里了，所以没法给朋友打电话。", "我把手机忘在学校了，所以没法给朋友打电话。", "我忘了朋友的电话号码，所以没有给朋友打电话。", "我把手机忘在家里了，但最后还是给朋友打了电话。"],
+    "answer": "A",
+    "explanation": "could not 表示过去“无法做到”，so 表示结果。"
+  },
+  {
+    "type": "sentence",
+    "level": "B1",
+    "prompt": "Although the task was difficult, the team finished it before the deadline.",
+    "context": null,
+    "options": ["因为这项任务很难，团队在截止日期后才完成它。", "尽管这项任务很难，团队还是在截止日期前完成了它。", "尽管这项任务很容易，团队还是在截止日期前完成了它。", "尽管这项任务很难，团队还是把完成时间推迟了。"],
+    "answer": "B",
+    "explanation": "although 表示让步，before the deadline 是“在截止日期前”。"
+  },
+  {
+    "type": "sentence",
+    "level": "B1",
+    "prompt": "The old bridge is being repaired, so we have to take a longer route.",
+    "context": null,
+    "options": ["那座旧桥已经修好了，所以我们不得不绕道而行。", "那座旧桥正在维修，所以我们可以走一条更近的路。", "那座旧桥正在维修，所以我们不必改变路线。", "那座旧桥正在维修，所以我们不得不绕道而行。"],
+    "answer": "D",
+    "explanation": "is being repaired 是现在进行时的被动语态，longer route 指更长的路线。"
+  },
+  {
+    "type": "sentence",
+    "level": "B1",
+    "prompt": "If I had more free time, I would learn to play the guitar.",
+    "context": null,
+    "options": ["如果我有更多空闲时间，我就会学弹吉他。", "虽然我有更多空闲时间，我还是不想学弹吉他。", "如果我有多余的钱，我就会买一把吉他。", "即使我有更多空闲时间，我也不会学弹吉他。"],
+    "answer": "A",
+    "explanation": "if 从句用过去式、主句用 would 表示与现在事实相反的假设。"
+  },
+  {
+    "type": "sentence",
+    "level": "B1",
+    "prompt": "She asked me whether I had finished the report before the meeting.",
+    "context": null,
+    "options": ["她告诉我会议结束后再完成报告。", "她问我为什么没有在会议前完成报告。", "她问我是否在会议前完成了报告。", "她问我是否会在会议前完成报告。"],
+    "answer": "C",
+    "explanation": "whether 引导宾语从句表示“是否”，had finished 表示更早发生。"
+  },
+  {
+    "type": "sentence",
+    "level": "B1",
+    "prompt": "The number of people who work from home has grown in recent years.",
+    "context": null,
+    "options": ["近年来，在家工作的人数有所减少。", "过去几年里，选择在家工作的人越来越少。", "近年来，在家工作的人数有所增加。", "近年来，在家工作的时间比以前更长了。"],
+    "answer": "C",
+    "explanation": "the number of... 表示“……的数量”，has grown 表示“增加了”。"
+  },
+  {
+    "type": "sentence",
+    "level": "B1",
+    "prompt": "Unless we leave now, we will miss the beginning of the concert.",
+    "context": null,
+    "options": ["除非我们现在出发，否则会错过音乐会的开场。", "如果我们现在出发，就不会错过音乐会的开场。", "即使我们现在出发，也会错过音乐会的开场。", "除非我们错过音乐会，否则现在就出发。"],
+    "answer": "A",
+    "explanation": "unless 表示“除非”，主句用 will 表示将来结果。"
+  },
+  {
+    "type": "sentence",
+    "level": "B1",
+    "prompt": "The book, which was published last year, has become very popular.",
+    "context": null,
+    "options": ["这本书去年很受欢迎，但一直没有出版。", "这本书明年出版，预计会非常受欢迎。", "这本书去年再版，但现在已经不再受欢迎。", "这本书是去年出版的，现在已经非常受欢迎。"],
+    "answer": "D",
+    "explanation": "which 引导非限制性定语从句，补充说明出版时间。"
+  },
+  {
+    "type": "sentence",
+    "level": "B1",
+    "prompt": "He suggested that we should meet at the library instead of the cafe.",
+    "context": null,
+    "options": ["他坚持我们在咖啡馆见面，而不是在图书馆。", "他建议我们在图书馆见面，而不是在咖啡馆。", "他建议我们取消在图书馆和咖啡馆的见面。", "他同意我们在咖啡馆见面，而不是在图书馆。"],
+    "answer": "B",
+    "explanation": "suggest that... should... 表示建议，instead of 表示“而不是”。"
+  },
+  {
+    "type": "sentence",
+    "level": "B1",
+    "prompt": "By the time we arrived, the presentation had already started.",
+    "context": null,
+    "options": ["我们到达的时候，演讲已经开始了。", "我们到达的时候，演讲还没有开始。", "我们离开的时候，演讲才刚刚开始。", "演讲开始的时候，我们已经离开了。"],
+    "answer": "A",
+    "explanation": "by the time 引导时间状语从句，had started 表示更早发生的动作。"
+  },
+  {
+    "type": "sentence",
+    "level": "B1",
+    "prompt": "The more carefully you plan, the fewer problems you will face later.",
+    "context": null,
+    "options": ["你计划得越仔细，之后遇到的问题就越多。", "你计划得越匆忙，之后遇到的问题就越少。", "你计划得越仔细，之后遇到的问题就越少。", "你计划得越仔细，之后花的时间就越少。"],
+    "answer": "C",
+    "explanation": "the more..., the fewer... 表示“越……就越少……”。"
+  },
+  {
+    "type": "sentence",
+    "level": "B1",
+    "prompt": "I wish I had taken more photos when I visited the island.",
+    "context": null,
+    "options": ["我真希望我去那座岛时没有拍那么多照片。", "我真希望我去那座岛时多拍了一些照片。", "我打算再去那座岛一次，多拍一些照片。", "我后悔没有去那座岛，所以没有拍照片。"],
+    "answer": "B",
+    "explanation": "wish 后接过去完成时表示对过去事情的遗憾。"
+  },
+  {
+    "type": "sentence",
+    "level": "B1",
+    "prompt": "People are advised to stay indoors while the strong winds continue.",
+    "context": null,
+    "options": ["大风停止后，人们被建议到户外活动。", "人们建议大风期间继续待在室内。", "人们被要求在大风期间离开室内。", "大风持续期间，建议人们待在室内。"],
+    "answer": "D",
+    "explanation": "be advised to 表示“被建议做某事”，while 表示“在……期间”。"
+  },
+  {
+    "type": "sentence",
+    "level": "B2",
+    "prompt": "The proposal was rejected not because it was impractical, but because it was too costly.",
+    "context": null,
+    "options": ["该提案被通过，不是因为它实用，而是因为成本很低。", "该提案被否决，不是因为它成本太高，而是因为它不切实际。", "该提案被否决，不是因为它不切实际，而是因为成本太高。", "该提案被推迟，不是因为它不切实际，而是因为成本太高。"],
+    "answer": "C",
+    "explanation": "not because... but because... 表示“不是因为……而是因为……”。"
+  },
+  {
+    "type": "sentence",
+    "level": "B2",
+    "prompt": "Having lived abroad for years, she found the local customs both familiar and strange.",
+    "context": null,
+    "options": ["在国外生活多年后，她觉得当地的风俗既熟悉又陌生。", "因为从未在国外生活，她觉得当地的风俗既熟悉又陌生。", "在国外生活多年后，她觉得当地的风俗完全无法理解。", "在国外生活多年后，她觉得当地的风俗和家乡完全一样。"],
+    "answer": "A",
+    "explanation": "having done 作状语表示先发生的动作，both... and... 表示“既……又……”。"
+  },
+  {
+    "type": "sentence",
+    "level": "B2",
+    "prompt": "Only after the data had been checked twice did the researchers publish their findings.",
+    "context": null,
+    "options": ["研究人员在数据核对之前就公布了他们的发现。", "数据只核对了一遍，研究人员就公布了他们的发现。", "尽管数据被核对了两遍，研究人员仍拒绝公布发现。", "直到数据被核对两遍之后，研究人员才公布他们的发现。"],
+    "answer": "D",
+    "explanation": "only after... 位于句首时主句倒装，强调“直到……才……”。"
+  },
+  {
+    "type": "sentence",
+    "level": "B2",
+    "prompt": "The new policy is intended to benefit small businesses rather than large corporations.",
+    "context": null,
+    "options": ["这项新政策旨在让大公司受益，而不是小企业。", "这项新政策旨在让小企业受益，而不是大公司。", "这项新政策旨在限制小企业，以保护大公司。", "这项新政策对小企业和大公司都没有任何影响。"],
+    "answer": "B",
+    "explanation": "be intended to 表示“旨在”，rather than 表示“而不是”。"
+  },
+  {
+    "type": "sentence",
+    "level": "C1",
+    "prompt": "Not until the final chapter does the author reveal the identity of the narrator.",
+    "context": null,
+    "options": ["作者在第一章就揭示了叙述者的身份。", "直到最后一章，作者才揭示叙述者的身份。", "直到最后一章，叙述者才揭示作者的身份。", "作者在最后一章仍然没有揭示叙述者的身份。"],
+    "answer": "B",
+    "explanation": "not until 位于句首引起部分倒装，强调“直到……才……”。"
+  },
+  {
+    "type": "sentence",
+    "level": "C1",
+    "prompt": "So subtle was the change in tone that few readers noticed it at first.",
+    "context": null,
+    "options": ["语气的变化如此明显，以至于所有读者立刻都注意到了。", "语气的变化如此细微，所以大多数读者立刻都注意到了。", "语气突然发生的变化让许多读者一开始感到非常困惑。", "语气的变化如此细微，以至于起初很少有读者注意到。"],
+    "answer": "D",
+    "explanation": "so + 形容词置于句首时用倒装，so... that... 表示“如此……以至于……”。"
+  },
+  {
+    "type": "sentence",
+    "level": "C1",
+    "prompt": "Were it not for the generous support of volunteers, the project would have failed.",
+    "context": null,
+    "options": ["要不是志愿者们的慷慨支持，这个项目本会失败。", "尽管志愿者们慷慨支持，这个项目还是失败了。", "要不是志愿者们的支持太少，这个项目本会成功。", "这个项目最终失败了，因为志愿者们没有提供支持。"],
+    "answer": "A",
+    "explanation": "were it not for... 是省略 if 的虚拟条件倒装，表示“要不是……”。"
+  },
+  {
+    "type": "sentence",
+    "level": "C1",
+    "prompt": "Rarely has a local exhibition attracted such widespread attention from the national press.",
+    "context": null,
+    "options": ["地方展览经常引起全国媒体如此广泛的关注。", "这个全国展览很少吸引当地媒体的关注。", "很少有地方展览能引起全国媒体如此广泛的关注。", "很少有全国媒体愿意报道这个地方展览。"],
+    "answer": "C",
+    "explanation": "rarely 位于句首引起部分倒装，强调“很少……”。"
+  }
+]

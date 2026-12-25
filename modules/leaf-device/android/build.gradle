@@ -1,0 +1,13 @@
+plugins {
+  id 'com.android.library'
+  id 'expo-module-gradle-plugin'
+}
+group = 'cn.leafpick.device'
+version = '1.0.0'
+android {
+  namespace 'cn.leafpick.device'
+  defaultConfig {
+    versionCode 1
+    versionName '1.0.0'
+  }
+}

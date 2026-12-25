@@ -1,0 +1,80 @@
+{
+  "expo": {
+    "name": "拾叶阅读",
+    "slug": "leafpick-reading",
+    "version": "3.0.0",
+    "scheme": "leafpick",
+    "platforms": [
+      "android"
+    ],
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "automatic",
+    "orientation": "default",
+    "updates": {
+      "enabled": false
+    },
+    "android": {
+      "package": "cn.leafpick.reader",
+      "versionCode": 30000,
+      "allowBackup": false,
+      "softwareKeyboardLayoutMode": "resize",
+      "adaptiveIcon": {
+        "backgroundColor": "#edf3ef",
+        "foregroundImage": "./assets/leaf.png"
+      },
+      "permissions": [
+        "android.permission.INTERNET"
+      ],
+      "blockedPermissions": [
+        "android.permission.READ_EXTERNAL_STORAGE",
+        "android.permission.WRITE_EXTERNAL_STORAGE",
+        "android.permission.RECORD_AUDIO"
+      ]
+    },
+    "plugins": [
+      "expo-router",
+      "expo-sqlite",
+      [
+        "expo-secure-store",
+        {
+          "configureAndroidBackup": false
+        }
+      ],
+      [
+        "expo-splash-screen",
+        {
+          "backgroundColor": "#edf3ef",
+          "image": "./assets/leaf.png",
+          "imageWidth": 140,
+          "dark": {
+            "backgroundColor": "#25362e"
+          }
+        }
+      ],
+      [
+        "expo-image-picker",
+        {
+          "cameraPermission": false,
+          "microphonePermission": false,
+          "colors": {
+            "cropToolbarColor": "#f6f7f2",
+            "cropToolbarIconColor": "#235f48",
+            "cropToolbarActionTextColor": "#235f48",
+            "cropBackButtonIconColor": "#235f48",
+            "cropBackgroundColor": "#f6f7f2"
+          },
+          "dark": {
+            "colors": {
+              "cropToolbarColor": "#191f22",
+              "cropToolbarIconColor": "#b5d3a7",
+              "cropToolbarActionTextColor": "#b5d3a7",
+              "cropBackButtonIconColor": "#b5d3a7",
+              "cropBackgroundColor": "#191f22"
+            }
+          }
+        }
+      ],
+      "./modules/leaf-device/withBackupRules.cjs"
+    ]
+  }
+}

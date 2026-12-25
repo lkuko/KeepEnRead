@@ -1,0 +1,52 @@
+{
+  "name": "leafpick-reading",
+  "version": "3.0.0",
+  "private": true,
+  "main": "expo-router/entry",
+  "description": "拾叶阅读 · Android 离线英语分级阅读",
+  "scripts": {
+    "start": "expo start --android",
+    "typecheck": "tsc --noEmit",
+    "test": "node --import tsx --test tests",
+    "export": "expo export --platform android",
+    "build:preview": "npx eas-cli build --platform android --profile preview",
+    "build:prod": "npx eas-cli build --platform android --profile production"
+  },
+  "dependencies": {
+    "@expo/ui": "~58.2.1",
+    "expo": "~58.1.5",
+    "expo-audio": "~58.0.12",
+    "expo-constants": "~58.0.16",
+    "expo-crypto": "~58.0.9",
+    "expo-file-system": "~58.0.18",
+    "expo-image-manipulator": "~58.0.16",
+    "expo-image-picker": "~58.0.10",
+    "expo-linking": "~58.0.18",
+    "expo-router": "~58.1.2",
+    "expo-secure-store": "~58.0.4",
+    "expo-speech": "~58.0.4",
+    "expo-splash-screen": "~58.0.16",
+    "expo-sqlite": "~58.0.20",
+    "expo-status-bar": "~58.0.6",
+    "expo-symbols": "~58.0.5",
+    "expo-system-ui": "~58.0.7",
+    "lucide-react-native": "^1.96.0",
+    "react": "19.3.0",
+    "react-native": "0.88.2",
+    "react-native-safe-area-context": "~5.11.1",
+    "react-native-screens": "~4.31.0",
+    "react-native-svg": "15.16.0"
+  },
+  "devDependencies": {
+    "@types/react": "~19.3.0",
+    "prettier": "^3.6.2",
+    "tsx": "^4.20.6",
+    "typescript": "~6.0.3"
+  },
+  "engines": {
+    "node": ">=22.13"
+  },
+  "overrides": {
+    "react-dom": "$react"
+  }
+}
