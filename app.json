@@ -2,6 +2,7 @@
   "expo": {
     "name": "拾叶阅读",
     "slug": "leafpick-reading",
+    "owner": "ailicute",
     "version": "3.0.0",
     "scheme": "leafpick",
     "platforms": [
@@ -75,6 +76,16 @@
         }
       ],
       "./modules/leaf-device/withBackupRules.cjs"
-    ]
+    ],
+    "extra": {
+      "router": {
+        "asyncRoutes": {
+          "web": true
+        }
+      },
+      "eas": {
+        "projectId": "ce320b6f-03ba-4861-910d-7bc2ae038e27"
+      }
+    }
   }
 }
